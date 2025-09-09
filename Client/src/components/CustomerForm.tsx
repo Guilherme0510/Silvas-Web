@@ -17,7 +17,15 @@ const CustomerForm: React.FC<CustomerFormProps> = ({ selectedPlan, onCancel }) =
     acceptTerms: false
   });
 
-  const [errors, setErrors] = useState<Partial<FormData>>({});
+  const [errors, setErrors] = useState<{
+    fullName?: string;
+    companyName?: string;
+    taxId?: string;
+    phone?: string;
+    whatsapp?: string;
+    googlePageLink?: string;
+    acceptTerms?: string;
+  }>({});
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value, type, checked } = e.target;
@@ -35,7 +43,15 @@ const CustomerForm: React.FC<CustomerFormProps> = ({ selectedPlan, onCancel }) =
   };
 
   const validate = (): boolean => {
-    const newErrors: Partial<FormData> = {};
+    const newErrors: {
+      fullName?: string;
+      companyName?: string;
+      taxId?: string;
+      phone?: string;
+      whatsapp?: string;
+      googlePageLink?: string;
+      acceptTerms?: string;
+    } = {};
     
     if (!formData.fullName) newErrors.fullName = "Campo obrigatório";
     if (!formData.companyName) newErrors.companyName = "Campo obrigatório";

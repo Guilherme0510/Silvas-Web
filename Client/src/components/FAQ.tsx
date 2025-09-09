@@ -7,28 +7,28 @@ interface FAQItem {
 
 const faqs: FAQItem[] = [
   {
-    question: "As avaliações são reais?",
-    answer: "Sim, todas as avaliações são feitas por usuários reais e verificados do Google. Elas são publicadas de forma gradual e natural para manter a credibilidade do seu perfil."
+    question: "Os sites criados são responsivos?",
+    answer: "Sim! Todos os sites e landing pages desenvolvidos pela Silvas Web são responsivos, funcionando perfeitamente em computadores, tablets e smartphones."
   },
   {
-    question: "Quanto tempo leva para as avaliações aparecerem?",
-    answer: "O processo completo leva em média 7 dias. As avaliações são publicadas gradualmente para manter a naturalidade e evitar suspeitas pelo Google."
+    question: "Posso adicionar conteúdos no blog?",
+    answer: "Sim! Todos os planos incluem um blog onde você pode publicar postagens, notícias ou novidades sobre seu negócio de forma simples e prática."
   },
   {
-    question: "Posso escolher o conteúdo das avaliações?",
-    answer: "Sim, nosso especialista entrará em contato após a compra para entender seu negócio e personalizar o conteúdo das avaliações de acordo com os serviços ou produtos oferecidos."
+    question: "O site terá integração com WhatsApp?",
+    answer: "Sim, todos os sites possuem integração com WhatsApp para facilitar o contato dos clientes com sua empresa."
   },
   {
-    question: "O Google pode remover as avaliações?",
-    answer: "Nossas avaliações seguem todas as diretrizes do Google e são feitas por perfis reais e ativos, minimizando o risco de remoção. Caso alguma avaliação seja removida, nós a substituímos sem custo adicional."
+    question: "Quanto tempo leva para o site ficar pronto?",
+    answer: "O prazo depende do plano escolhido, mas geralmente o site é entregue entre 7 a 15 dias úteis, dependendo da complexidade e quantidade de páginas."
   },
   {
-    question: "Como faço para monitorar as avaliações?",
-    answer: "Você receberá notificações por e-mail ou WhatsApp cada vez que uma nova avaliação for publicada em seu perfil do Google."
+    question: "Vocês oferecem suporte após a entrega?",
+    answer: "Sim! Todos os planos incluem suporte inicial, garantindo que você consiga gerenciar seu site e blog sem dificuldades."
   },
   {
-    question: "Posso solicitar avaliações para mais de um estabelecimento?",
-    answer: "Sim, você pode adquirir planos para diferentes estabelecimentos. Cada plano é aplicado a um único perfil do Google."
+    question: "Posso solicitar alterações ou melhorias no site?",
+    answer: "Sim! Após a entrega, você pode solicitar ajustes e pequenas melhorias conforme necessário, dependendo do plano contratado."
   }
 ];
 
@@ -45,7 +45,7 @@ const FAQ: React.FC = () => {
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Perguntas Frequentes</h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Tire suas dúvidas sobre nosso serviço de avaliações no Google.
+            Tire suas dúvidas sobre os serviços de criação de sites, landing pages e blogs da Silvas Web.
           </p>
         </div>
         

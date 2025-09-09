@@ -1,9 +1,8 @@
 export interface Plan {
   id: string;
   title: string;
-  price: string;
-  reviews: number;
-  paymentLink: string;
+  subtitle: string;
+  features: string[];
 }
 
 export interface Testimonial {

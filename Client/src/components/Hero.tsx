@@ -1,68 +1,106 @@
-import React from 'react';
-import { Star } from 'lucide-react';
+import { useEffect, useMemo, useState } from "react";
+import { motion } from "framer-motion";
+import Particles, { initParticlesEngine } from "@tsparticles/react";
+import { loadSlim } from "@tsparticles/slim";
+import Mockup from "../assets/exemploSite_2.png";
 
 const Hero = () => {
+  const [init, setInit] = useState(false);
+
+  useEffect(() => {
+    initParticlesEngine(async (engine) => {
+      await loadSlim(engine);
+    }).then(() => setInit(true));
+  }, []);
+
+  const particlesLoaded = async (container?: unknown): Promise<void> => {
+    console.log("Particles loaded:", container);
+  };
+
+  const options = useMemo(
+    () => ({
+      fullScreen: { enable: false },
+      particles: {
+        number: { value: 100, density: { enable: true, area: 800 } },
+        color: { value: "#3cbd91" },
+        shape: { type: "circle" },
+        opacity: { value: 0.7 },
+        size: { value: { min: 1, max: 5 } },
+        move: { enable: true, speed: 4, outModes: "bounce" as const },
+        links: { enable: true, distance: 150, color: "#3cbd91", opacity: 0.3, width: 1 },
+      },
+      interactivity: {
+        events: {
+          onHover: { enable: true, mode: "repulse" },
+          onClick: { enable: true, mode: "push" },
+        },
+        modes: {
+          repulse: { distance: 120, duration: 0.5 },
+          push: { quantity: 4 },
+        },
+      },
+      detectRetina: true,
+    }),
+    []
+  );
+
   return (
-    <section id="inicio" className="bg-gradient-to-r from-blue-600 via-blue-500 to-blue-700 text-white py-20">
-      <div className="container mx-auto px-4">
-        <div className="flex flex-col md:flex-row items-center">
-          <div className="md:w-1/2 mb-10 md:mb-0">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">
-              Aumente sua credibilidade com avaliações 5 estrelas no Google
-            </h1>
-            <p className="text-xl mb-6">
-              Destaque seu negócio com avaliações positivas e atraia mais clientes. Resultados garantidos!
-            </p>
-            <div className="flex items-center mb-8">
-              {[...Array(5)].map((_, i) => (
-                <Star key={i} className="h-6 w-6 text-yellow-400 mr-1" fill="currentColor" />
-              ))}
-              <span className="ml-2 text-lg">Milhares de empresas satisfeitas</span>
-            </div>
-            <a 
-              href="#planos" 
-              className="inline-block bg-white text-blue-600 font-bold py-3 px-8 rounded-full hover:bg-gray-100 transition-colors shadow-lg"
+    <section className="relative bg-[#1E3A8A] text-white flex items-center justify-center min-h-[90vh] overflow-hidden">
+      {init && (
+        <Particles
+          id="tsparticles"
+          particlesLoaded={particlesLoaded}
+          options={options}
+          className="absolute inset-0 z-0"
+          style={{ width: "100%", height: "100%" }}
+        />
+      )}
+      <div className="relative z-20 container mx-auto flex flex-col-reverse md:flex-row items-center gap-12 px-6">
+        <motion.div
+          className="md:w-1/2 text-center md:text-left"
+          initial={{ opacity: 0, x: -80 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 1 }}
+        >
+          <h1 className="text-4xl md:text-5xl font-extrabold mb-6 leading-tight drop-shadow-lg">
+            Transformamos sua ideia em{" "}
+            <span className="text-[#3cbd91]">soluções digitais profissionais</span>
+          </h1>
+          <p className="text-lg md:text-xl mb-10 text-gray-200 drop-shadow-md">
+            Sites, sistemas e aplicativos feitos sob medida para destacar sua marca no digital.
+          </p>
+          <div className="flex justify-center md:justify-start gap-4">
+            <motion.a
+              href="#contato"
+              className="bg-[#3cbd91] text-[#1E3A8A] font-semibold py-3 px-8 rounded-xl shadow-2xl hover:shadow-3xl hover:scale-105 transition-all duration-300"
+              whileHover={{ scale: 1.07, y: -2 }}
+              whileTap={{ scale: 0.95 }}
             >
-              Ver Planos
-            </a>
+              Solicitar Orçamento
+            </motion.a>
+            <motion.a
+              href="#portfolio"
+              className="border-2 border-white font-semibold py-3 px-8 rounded-xl hover:bg-white hover:text-[#1E3A8A] transition-all duration-300"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              Ver Portfólio
+            </motion.a>
           </div>
-          <div className="md:w-1/2 flex justify-center">
-            <div className="relative">
-              <div className="bg-white p-6 rounded-lg shadow-xl transform rotate-3">
-                <div className="flex items-center mb-4">
-                  <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center mr-3">
-                    <Star className="h-6 w-6 text-blue-600" fill="currentColor" />
-                  </div>
-                  <div>
-                    <div className="font-bold">Restaurante Exemplo</div>
-                    <div className="flex">
-                      {[...Array(5)].map((_, i) => (
-                        <Star key={i} className="h-4 w-4 text-yellow-400" fill="currentColor" />
-                      ))}
-                    </div>
-                  </div>
-                </div>
-                <p className="text-gray-700">"Ótimo atendimento e comida maravilhosa! Recomendo a todos!"</p>
-              </div>
-              <div className="bg-white p-6 rounded-lg shadow-xl absolute top-10 -right-5 transform -rotate-2">
-                <div className="flex items-center mb-4">
-                  <div className="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center mr-3">
-                    <Star className="h-6 w-6 text-red-600" fill="currentColor" />
-                  </div>
-                  <div>
-                    <div className="font-bold">Clínica Exemplo</div>
-                    <div className="flex">
-                      {[...Array(5)].map((_, i) => (
-                        <Star key={i} className="h-4 w-4 text-yellow-400" fill="currentColor" />
-                      ))}
-                    </div>
-                  </div>
-                </div>
-                <p className="text-gray-700">"Profissionais excelentes! Resultado incrível!"</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        </motion.div>
+        <motion.div
+          className="md:w-1/2 flex justify-center relative"
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1 }}
+          whileHover={{ scale: 1.10, rotate: 1 }}
+        >
+          <img
+            src={Mockup}
+            alt="Mockup de site"
+            className="rounded-3xl shadow-2xl border-4 border-[#3cbd91]/70"
+          />
+        </motion.div>
       </div>
     </section>
   );

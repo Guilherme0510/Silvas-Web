@@ -1,36 +1,56 @@
-import { Testimonial } from '../types';
-
-export const testimonials: Testimonial[] = [
+export const testimonials = [
   {
     id: 1,
-    name: 'Carlos Oliveira',
-    company: 'Restaurante Sabor Brasileiro',
-    image: 'https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
-    content: 'As avaliações que adquirimos através do GMaps Brasil foram fundamentais para aumentar nossa visibilidade. Nosso restaurante agora aparece nas primeiras buscas do Google e o fluxo de clientes aumentou consideravelmente.',
-    rating: 5
+    name: "DS Hair",
+    company: "DS Hair",
+    image: "https://i.pravatar.cc/150?img=1",
+    rating: 5,
+    content: "O site ficou incrível! Nosso fluxo de clientes aumentou, a integração com WhatsApp facilitou o contato e ainda podemos criar postagens no blog sempre que quisermos.",
+    link: "https://ds-hair.vercel.app/",
   },
   {
     id: 2,
-    name: 'Ana Paula Santos',
-    company: 'Clínica Estética BeautyPlus',
-    image: 'https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
-    content: 'Serviço excelente e muito profissional. Em apenas uma semana, todas as avaliações foram entregues conforme prometido. O atendimento pós-venda também foi impecável!',
-    rating: 5
+    name: "BB Festas",
+    company: "BB Festas",
+    image: "https://i.pravatar.cc/150?img=7",
+    rating: 5,
+    content: "Muito profissionais! O site é intuitivo e nossos clientes conseguem encontrar todas as informações rapidamente.",
+    link: "https://www.bbfestas.com/",
   },
   {
     id: 3,
-    name: 'Roberto Almeida',
-    company: 'Auto Center Veloz',
-    image: 'https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
-    content: 'Investir nas avaliações do Google foi a melhor decisão para meu negócio. O ROI foi impressionante, com aumento de 35% nas ligações de novos clientes após a primeira semana com as novas avaliações.',
-    rating: 5
+    name: "Cred Tech Demo",
+    company: "Cred Tech",
+    image: "https://i.pravatar.cc/150?img=3",
+    rating: 5,
+    content: "A landing page desenvolvida atendeu todas as nossas necessidades, com design claro e responsivo. Estamos muito satisfeitos!",
+    link: "https://cred-tech-demo.vercel.app/",
   },
   {
     id: 4,
-    name: 'Mariana Costa',
-    company: 'Pet Shop Patinhas Felizes',
-    image: 'https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
-    content: 'Nosso pet shop tinha poucas avaliações, mesmo com clientes satisfeitos. Após usar o serviço, nossa presença online melhorou e agora recebemos muito mais visitas de novos clientes. Totalmente recomendado!',
-    rating: 5
-  }
+    name: "TF Energia",
+    company: "TF Energia",
+    image: "https://i.pravatar.cc/150?img=10",
+    rating: 5,
+    content: "Excelente trabalho! O site corporativo ficou profissional e nossos clientes conseguem navegar facilmente.",
+    link: "https://tfenergia.com.br/",
+  },
+  {
+    id: 5,
+    name: "TF Gestão de Tráfego",
+    company: "TF Gestão de Tráfego",
+    image: "https://i.pravatar.cc/150?img=5",
+    rating: 5,
+    content: "O site é funcional e bonito, permitindo que nossos clientes entendam nossos serviços rapidamente.",
+    link: "https://tfgestaodetrafego.com.br/",
+  },
+  {
+    id: 6,
+    name: "Faz Tudo Soluções",
+    company: "Faz Tudo Soluções",
+    image: "https://i.pravatar.cc/150?img=11",
+    rating: 5,
+    content: "O site ajudou muito a nossa presença online, com design responsivo e informações bem organizadas.",
+    link: "https://faz-tudo-solucoes.vercel.app/",
+  },
 ];

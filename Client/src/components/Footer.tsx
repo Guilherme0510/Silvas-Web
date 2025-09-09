@@ -9,10 +9,10 @@ const Footer: React.FC = () => {
           <div>
             <div className="flex items-center mb-4">
               <Star className="h-6 w-6 text-yellow-400 fill-current mr-2" />
-              <span className="text-xl font-bold">GMaps Brasil</span>
+              <span className="text-xl font-bold">Silvas Web</span>
             </div>
             <p className="text-gray-400 mb-4">
-              Especialistas em aumentar a visibilidade da sua empresa com avaliações reais e 5 estrelas no Google.
+              Especialistas em desenvolvimento de sistemas, websites e aplicativos sob medida para seu negócio.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-400 hover:text-white transition-colors">
@@ -46,10 +46,10 @@ const Footer: React.FC = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4">Nossos Serviços</h3>
             <ul className="space-y-2">
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Avaliações no Google</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Gestão de Reputação</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">SEO Local</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Marketing Digital</a></li>
+              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Desenvolvimento de Websites</a></li>
+              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Sistemas Personalizados</a></li>
+              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Aplicativos Mobile</a></li>
+              <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Consultoria em TI</a></li>
             </ul>
           </div>
           
@@ -62,22 +62,22 @@ const Footer: React.FC = () => {
               </li>
               <li className="flex items-center">
                 <Phone className="h-5 w-5 text-gray-400 mr-2" />
-                <a href="tel:08005802766" className="text-gray-400 hover:text-white transition-colors">0800 580 2766</a>
+                <a href="tel:+5511999999999" className="text-gray-400 hover:text-white transition-colors">(11) 99999-9999</a>
               </li>
               <li className="flex items-center">
                 <Phone className="h-5 w-5 text-gray-400 mr-2" />
-                <a href="https://wa.me/551142006110" className="text-gray-400 hover:text-white transition-colors">WhatsApp: (11) 4200-6110</a>
+                <a href="https://wa.me/5511999999999" className="text-gray-400 hover:text-white transition-colors">WhatsApp: (11) 99999-9999</a>
               </li>
               <li className="flex items-center">
                 <Mail className="h-5 w-5 text-gray-400 mr-2" />
-                <a href="mailto:contato@gmapsbrasil.com" className="text-gray-400 hover:text-white transition-colors">contato@gmapsbrasil.com</a>
+                <a href="mailto:contato@silvasweb.com" className="text-gray-400 hover:text-white transition-colors">contato@silvasweb.com</a>
               </li>
             </ul>
           </div>
         </div>
         
         <div className="pt-8 border-t border-gray-800 text-center text-gray-400 text-sm">
-          <p>&copy; {new Date().getFullYear()} GMaps Brasil. Todos os direitos reservados.</p>
+          <p>&copy; {new Date().getFullYear()} Silvas Web. Todos os direitos reservados.</p>
           <div className="mt-2 space-x-4">
             <a href="#" className="hover:text-white transition-colors">Termos de Uso</a>
             <span>|</span>
