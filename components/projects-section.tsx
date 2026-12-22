@@ -41,7 +41,7 @@ export function ProjectsSection() {
             Cada negócio tem uma história. O site certo ajuda a contar a sua.
           </p>
         </div>
-        <div className="mt-10 grid gap-x-5 gap-y-9 sm:grid-cols-4 lg:mt-14 lg:gap-x-7 lg:gap-y-12">
+        <div className="mt-10 grid gap-x-5 gap-y-9 sm:grid-cols-3 lg:mt-14 lg:gap-x-7 lg:gap-y-12">
           {projects.map((project, index) => (
             <article key={project.name} className="project-card group">
               <Link href={project.link} className="block">
