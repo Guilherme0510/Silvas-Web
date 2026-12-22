@@ -13,7 +13,7 @@ const projects = [
   {
     name: "Cred Tech",
     category: "Crédito & Suporte financeiro",
-    image: "/projects/cred-tech",
+    image: "/projects/cred-tech.png",
     alt: "",
     link: "https://cred-tech-demo.vercel.app/"
   },
