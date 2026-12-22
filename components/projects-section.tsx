@@ -6,28 +6,21 @@ const projects = [
   {
     name: "DS Hair",
     category: "Beleza & cuidado",
-    image: "/projects/logo-dshair.jpg",
+    image: "/projects/ds-hair.png",
     alt: "Imagem ilustrativa de salão de beleza para substituir pela imagem do projeto DS Hair",
     link: "https://ds-hair.vercel.app/"
   },
   {
-    name: "BB Festas",
-    category: "Eventos & celebrações",
+    name: "Cred Tech",
+    category: "Crédito & Suporte financeiro",
     image: "/projects/logo-bbfestas.png",
-    alt: "Imagem ilustrativa de decoração de festa para substituir pela imagem do projeto BB Festas",
-    link: "https://www.bbfestas.com/"
-  },
-  {
-    name: "TF Gestão de Trafego",
-    category: "Marketing & Trafego Pago",
-    image: "/projects/logo-tfGestao.png",
     alt: "",
-    link: "https://tfgestaodetrafego.com.br/"
+    link: "https://cred-tech-demo.vercel.app/"
   },
   {
     name: "Faz Tudo Soluções",
     category: "Serviços para o lar",
-    image: "/projects/logo-fazTudo.png",
+    image: "/projects/faz-tudo.png",
     alt: "Imagem ilustrativa de manutenção residencial para substituir pela imagem do projeto Faz Tudo Soluções",
     link: "https://faz-tudo-solucoes.vercel.app/"
   },
